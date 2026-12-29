@@ -3,6 +3,8 @@
 A guarded GenAI train-booking demo built with **Groq (`openai/gpt-oss-20b`)**, **Python**, and **Streamlit**. It translates natural-language travel requests (English & Hinglish) into structured search filters, enforces deterministic validation guardrails, filters by departure time window, and requires explicit human-in-the-loop confirmation before completing a mock booking.
 
 > **Demo Scope:** Train schedules, fares, durations, and bookings are hardcoded mock/in-memory data. No real IRCTC API calls or actual ticket bookings are made.
+> <img width="930" height="876" alt="image" src="https://github.com/user-attachments/assets/d85e5e59-248a-409f-8591-a6354afb21b1" />
+
 
 ## Features
 
