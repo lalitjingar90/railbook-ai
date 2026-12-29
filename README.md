@@ -54,6 +54,6 @@ User Query (English / Hinglish) -> `parse()` (Groq API `openai/gpt-oss-20b`, `te
 
 ## Author
 
-**Lalit Kumar Jingar** — [GitHub]([https://github.com/lalitjingar90](https://www.linkedin.com/in/lalit-jingar/))
+**Lalit Kumar Jingar** — [GitHub](https://www.linkedin.com/in/lalit-jingar/)
 
 
